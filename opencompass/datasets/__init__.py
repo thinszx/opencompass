@@ -79,6 +79,7 @@ from .healthbench.healthbench import *  # noqa: F401, F403
 from .hellaswag import *  # noqa: F401, F403
 from .hle import *  # noqa: F401, F403
 from .huggingface import *  # noqa: F401, F403
+from .iolaichallenge import IOLAIDataset, IOLAIEvaluator  # noqa: F401
 from .humaneval import *  # noqa: F401, F403
 from .humaneval_multi import *  # noqa: F401, F403
 from .humaneval_pro import *  # noqa: F401, F403

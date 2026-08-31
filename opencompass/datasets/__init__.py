@@ -89,6 +89,7 @@ from .IFEval.ifeval import IFEvalDataset, IFEvaluator  # noqa: F401, F403
 from .inference_ppl import InferencePPLDataset  # noqa: F401, F403
 from .infinitebench import *  # noqa: F401, F403
 from .internsandbox import *  # noqa: F401, F403
+from .iol_ai import IOLAIDataset, IOLAIEvaluator  # noqa: F401, F403
 from .inverse_ifeval import InverseIFEvalDataset  # noqa: F401
 from .inverse_ifeval import InverseIFEvalJudgePromptTemplate  # noqa: F401
 from .inverse_ifeval import inverse_ifeval_judge_postprocess  # noqa: F401

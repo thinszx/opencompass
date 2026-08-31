@@ -10,6 +10,13 @@
     paper: https://arxiv.org/abs/2509.04292
     configpath: opencompass/configs/datasets/InverseIFEval/InverseIFEval_gen.py
     configpath_llmjudge: ''
+
+- iol_ai:
+    name: IOL-AI Challenge
+    category: Reasoning
+    paper: https://iol-ai-challenge.org/
+    configpath: opencompass/configs/datasets/iol_ai/iol_ai_gen.py
+    configpath_llmjudge: ''
 - nphard:
     name: NPHardEval
     category: Reasoning

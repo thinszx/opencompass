@@ -146,6 +146,12 @@
     paper: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10778138
     configpath: opencompass/configs/datasets/MedBench/medbench_gen.py
     configpath_llmjudge: ''
+- HealMed:
+    name: HealMed
+    category: Knowledge / Medicine
+    paper: https://huggingface.co/datasets/li-lab/HealMed
+    configpath: opencompass/configs/datasets/HealMed/healmed_gen.py
+    configpath_llmjudge: opencompass/configs/datasets/HealMed/healmed_gen.py
 - MedCalc_Bench:
     name: MedCalc_Bench
     category: Knowledge / Medicine

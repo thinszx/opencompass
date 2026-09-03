@@ -76,6 +76,7 @@ from .gpqa import *  # noqa: F401, F403
 from .gsm8k import *  # noqa: F401, F403
 from .gsm_hard import *  # noqa: F401, F403
 from .healthbench.healthbench import *  # noqa: F401, F403
+from .healmed import HealMedAccuracyEvaluator, HealMedDataset, healmed_judge_postprocess  # noqa: F401
 from .hellaswag import *  # noqa: F401, F403
 from .hle import *  # noqa: F401, F403
 from .huggingface import *  # noqa: F401, F403

@@ -37,6 +37,14 @@ from .circular import *  # noqa: F401, F403
 from .civilcomments import *  # noqa: F401, F403
 from .clbench import *  # noqa: F401, F403
 from .climaqa import *  # noqa: F401, F403
+from .clinical_error_detection import (  # noqa: F401
+    ClinicalErrorDetectionDataset,
+    ClinicalErrorDetectionEvaluator,
+    CLINICAL_ERROR_DETECTION_REVISION,
+    PROMPTS,
+    ensure_clinical_error_detection_data,
+    parse_error_verdict,
+)
 from .clozeTest_maxmin import *  # noqa: F401, F403
 from .cluewsc import *  # noqa: F401, F403
 from .cmb import *  # noqa: F401, F403
